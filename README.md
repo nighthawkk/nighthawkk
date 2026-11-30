@@ -3,24 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/Nighthawk0110">
-    <img src="https://img.shields.io/badge/X-@Nighthawk0110-0F172A?style=flat-square&logo=x&logoColor=38BDF8&labelColor=080C15" alt="X @Nighthawk0110" />
-  </a>
-  <a href="https://github.com/nighthawkk?tab=followers">
-    <img src="https://img.shields.io/github/followers/nighthawkk?style=flat-square&label=Followers&color=0F172A&labelColor=080C15&logo=github&logoColor=3DDC84" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/nighthawkk?tab=repositories">
-    <img src="https://img.shields.io/github/stars/nighthawkk?affiliations=OWNER&style=flat-square&label=Stars&color=0F172A&labelColor=080C15&logo=github&logoColor=38BDF8" alt="GitHub Stars" />
-  </a>
+  <a href="https://x.com/Nighthawk0110"><img src="https://img.shields.io/badge/-@Nighthawk0110-0F172A?style=flat-square&logo=x&logoColor=38BDF8&labelColor=080C15" alt="X @Nighthawk0110" /></a>&nbsp;
+  <a href="https://github.com/nighthawkk?tab=followers"><img src="https://img.shields.io/github/followers/nighthawkk?style=flat-square&label=Followers&color=0F172A&labelColor=080C15&logo=github&logoColor=3DDC84" alt="GitHub Followers" /></a>&nbsp;
+  <a href="https://github.com/nighthawkk?tab=repositories"><img src="https://img.shields.io/github/stars/nighthawkk?affiliations=OWNER&style=flat-square&label=Stars&color=0F172A&labelColor=080C15&logo=github&logoColor=38BDF8" alt="GitHub Stars" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/aman-kumar-573a3a76/"><img src="https://img.shields.io/badge/LinkedIn-Aman%20Kumar-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=080C15" alt="LinkedIn" /></a>&nbsp;
   <img src="https://komarev.com/ghpvc/?username=nighthawkk&label=Profile%20views&color=0e75b6&style=flat-square" alt="nighthawkk" />
   <!-- Uncomment when your blog / LinkedIn are ready:
-  <a href="https://nighthawkk.github.io">
-    <img src="https://img.shields.io/badge/Blog-Writeups%20%26%20Research-0F172A?style=flat-square&logo=rss&logoColor=3DDC84&labelColor=080C15" alt="Blog" />
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE/">
-    <img src="https://img.shields.io/badge/LinkedIn-Aman%20Kumar-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=080C15" alt="LinkedIn" />
-  </a>
-  -->
+  &nbsp;<a href="https://nighthawkk.github.io"><img src="https://img.shields.io/badge/Blog-Writeups%20%26%20Research-0F172A?style=flat-square&logo=rss&logoColor=3DDC84&labelColor=080C15" alt="Blog" /></a>
+   -->
 </p>
 
 ---
