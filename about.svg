@@ -1,54 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 454" width="1520" height="454" role="img" aria-label="Aman Kumar (@nighthawkk) — Security Engineer, Android &amp; iOS Research">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 492" width="1000" height="492" role="img" aria-label="Aman Kumar (@nighthawkk) — Security Engineer, Android &amp; iOS Research">
   <defs>
-    <!-- Pitch Carbon base & restrained ambient lighting -->
     <radialGradient id="bloomGreen" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#3DDC84" stop-opacity="0.14"/>
-      <stop offset="45%" stop-color="#3DDC84" stop-opacity="0.035"/>
+      <stop offset="48%" stop-color="#3DDC84" stop-opacity="0.035"/>
       <stop offset="100%" stop-color="#3DDC84" stop-opacity="0"/>
     </radialGradient>
-
     <radialGradient id="bloomCrim" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0.13"/>
-      <stop offset="45%" stop-color="#FF2E4C" stop-opacity="0.03"/>
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0.15"/>
+      <stop offset="48%" stop-color="#FF2E4C" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#FF2E4C" stop-opacity="0"/>
     </radialGradient>
-
     <radialGradient id="bloomAmber" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#FF7A1A" stop-opacity="0.11"/>
-      <stop offset="45%" stop-color="#FF7A1A" stop-opacity="0.025"/>
+      <stop offset="0%" stop-color="#FF7A1A" stop-opacity="0.12"/>
+      <stop offset="48%" stop-color="#FF7A1A" stop-opacity="0.025"/>
       <stop offset="100%" stop-color="#FF7A1A" stop-opacity="0"/>
     </radialGradient>
 
-    <pattern id="swissGrid" width="56" height="56" patternUnits="userSpaceOnUse">
-      <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    <pattern id="swissGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
     </pattern>
 
     <clipPath id="outerClip">
-      <rect x="0.75" y="0.75" width="1518.5" height="452.5" rx="6"/>
+      <rect x="0.75" y="0.75" width="998.5" height="490.5" rx="6"/>
     </clipPath>
 
-    <!-- Subtle crisp node glows -->
     <filter id="glowG" x="-40%" y="-40%" width="180%" height="180%">
-      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#3DDC84" flood-opacity="0.75"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#3DDC84" flood-opacity="0.75"/>
     </filter>
-    <filter id="glowR" x="-35%" y="-35%" width="170%" height="170%">
-      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#FF2E4C" flood-opacity="0.42"/>
+    <filter id="glowR" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#FF2E4C" flood-opacity="0.42"/>
     </filter>
-    <filter id="glowA" x="-35%" y="-35%" width="170%" height="170%">
-      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#FF7A1A" flood-opacity="0.34"/>
+    <filter id="glowA" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#FF7A1A" flood-opacity="0.34"/>
     </filter>
 
-    <!-- Arrowhead markers -->
-    <marker id="mRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="mRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 Z" fill="#FF2E4C"/>
     </marker>
-    <marker id="mAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="mAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 Z" fill="#FF7A1A"/>
     </marker>
-    <marker id="mGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="mGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 Z" fill="#3DDC84"/>
     </marker>
-    <marker id="mWht" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+    <marker id="mWht" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 Z" fill="#A1A1AA"/>
     </marker>
 
@@ -58,181 +53,142 @@
     </style>
   </defs>
 
-  <!-- ==================== CANVAS & SWISS ARCHITECTURE ==================== -->
+  <!-- ==================== CANVAS ==================== -->
   <g clip-path="url(#outerClip)">
-    <rect width="1520" height="454" fill="#09090B"/>
-    <rect width="1520" height="454" fill="url(#swissGrid)"/>
-
-    <!-- Restrained atmospheric blooms tied directly to active nodes -->
-    <circle cx="240" cy="40" r="340" fill="url(#bloomGreen)"/>
-    <circle cx="1390" cy="145" r="280" fill="url(#bloomCrim)"/>
-    <circle cx="1390" cy="275" r="260" fill="url(#bloomAmber)"/>
-
-    <!-- Subtle concentric telemetry rings on right blueprint -->
-    <circle cx="1392" cy="140" r="88" fill="none" stroke="#FF2E4C" stroke-opacity="0.11" stroke-dasharray="3 6"/>
-    <circle cx="1392" cy="140" r="168" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    <rect width="1000" height="492" fill="#09090B"/>
+    <rect width="1000" height="492" fill="url(#swissGrid)"/>
+    <circle cx="190" cy="40" r="280" fill="url(#bloomGreen)"/>
+    <circle cx="880" cy="300" r="240" fill="url(#bloomCrim)"/>
+    <circle cx="520" cy="420" r="220" fill="url(#bloomAmber)"/>
   </g>
 
-  <!-- Outer Crisp Frame -->
-  <rect x="0.75" y="0.75" width="1518.5" height="452.5" rx="6" fill="none" stroke="#27272A" stroke-width="1.5"/>
+  <!-- Outer Frame & Swiss Structural Hairlines -->
+  <rect x="0.75" y="0.75" width="998.5" height="490.5" rx="6" fill="none" stroke="#27272A" stroke-width="1.5"/>
+  <line x1="34" y1="42" x2="966" y2="42" stroke="#27272A" stroke-width="1"/>
+  <line x1="34" y1="238" x2="966" y2="238" stroke="#27272A" stroke-width="1"/>
+  <line x1="34" y1="450" x2="966" y2="450" stroke="#27272A" stroke-width="1"/>
+  <line x1="664" y1="42" x2="664" y2="238" stroke="#27272A" stroke-width="1"/>
 
-  <!-- Structural Swiss Hairlines -->
-  <line x1="48" y1="44" x2="1472" y2="44" stroke="#27272A" stroke-width="1"/>
-  <line x1="48" y1="410" x2="1472" y2="410" stroke="#27272A" stroke-width="1"/>
-  <line x1="820" y1="44" x2="820" y2="410" stroke="#27272A" stroke-width="1"/>
-
-  <!-- Registration Crosshairs -->
-  <text x="44" y="48.5" class="mono" font-size="13" fill="#52525B">+</text>
-  <text x="1468" y="48.5" class="mono" font-size="13" fill="#52525B">+</text>
-  <text x="44" y="414.5" class="mono" font-size="13" fill="#52525B">+</text>
-  <text x="1468" y="414.5" class="mono" font-size="13" fill="#52525B">+</text>
-  <text x="816" y="48.5" class="mono" font-size="13" fill="#52525B">+</text>
-  <text x="816" y="414.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <!-- Corner & Intersection Crosshairs -->
+  <text x="30" y="46.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="962" y="46.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="660" y="46.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="30" y="242.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="962" y="242.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="660" y="242.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="30" y="454.5" class="mono" font-size="13" fill="#52525B">+</text>
+  <text x="962" y="454.5" class="mono" font-size="13" fill="#52525B">+</text>
 
   <!-- ==================== TOP TELEMETRY STRIP ==================== -->
-  <rect x="48" y="18" width="7" height="7" fill="#3DDC84" filter="url(#glowG)"/>
-  <text x="65" y="25.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#A1A1AA">SECURITY ENGINEER @ GOOGLE  //  ANDROID ANTI-MALWARE</text>
+  <rect x="34" y="17" width="8" height="8" fill="#3DDC84" filter="url(#glowG)"/>
+  <text x="52" y="25.5" class="mono" font-size="12" font-weight="700" letter-spacing="1.1" fill="#D4D4D8">SECURITY ENGINEER @ GOOGLE  //  ANDROID ANTI-MALWARE</text>
+  <text x="966" y="25.5" text-anchor="end" class="mono" font-size="12" font-weight="700" letter-spacing="1.0" fill="#3DDC84">ANDROID &amp; iOS · ARM64</text>
 
-  <text x="1472" y="25.5" text-anchor="end" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.3" fill="#71717A">
-    MOBILE INTERNALS  ·  <tspan fill="#3DDC84">ANDROID &amp; iOS  ·  ARM64</tspan>
-  </text>
+  <!-- ==================== TIER 1: HERO IDENTITY (LEFT) ==================== -->
+  <rect x="34" y="66" width="22" height="2.5" fill="#3DDC84"/>
+  <text x="65" y="71.5" class="mono" font-size="12" font-weight="700" letter-spacing="1.6" fill="#3DDC84">VULNERABILITY &amp; MALWARE RESEARCH</text>
 
-  <!-- ==================== LEFT EDITORIAL COLUMN ==================== -->
+  <text x="32" y="136" class="sans" font-size="56" font-weight="900" letter-spacing="-2.0" fill="#FAFAFA">Aman Kumar<tspan fill="#3DDC84">.</tspan></text>
 
-  <!-- Kicker -->
-  <rect x="48" y="80" width="24" height="2" fill="#3DDC84"/>
-  <text x="82" y="85" class="mono" font-size="12" font-weight="700" letter-spacing="1.9" fill="#3DDC84">VULNERABILITY &amp; MALWARE RESEARCH</text>
-
-  <!-- Monumental Name + Crisp Handle -->
-  <text x="46" y="160" class="sans" font-size="70" font-weight="900" letter-spacing="-2.6" fill="#FAFAFA">Aman Kumar<tspan fill="#3DDC84">.</tspan></text>
-
-  <g transform="translate(526, 118)">
-    <rect width="154" height="36" rx="2" fill="#111114" stroke="#3F3F46" stroke-width="1.1"/>
-    <rect width="3.5" height="36" fill="#3DDC84"/>
-    <text x="80" y="23.5" text-anchor="middle" class="mono" font-size="16" font-weight="700" letter-spacing="0.6" fill="#E4E4E7">@nighthawkk</text>
+  <g transform="translate(414, 98)">
+    <rect width="148" height="35" rx="2" fill="#111114" stroke="#3F3F46" stroke-width="1.2"/>
+    <rect width="4" height="35" fill="#3DDC84"/>
+    <text x="76" y="23" text-anchor="middle" class="mono" font-size="15.5" font-weight="700" fill="#FAFAFA">@nighthawkk</text>
   </g>
 
-  <!-- Editorial Tagline (2 balanced lines, zero orphan words) -->
-  <text x="48" y="212" class="sans" font-size="19.5" fill="#A1A1AA">
-    Researching <tspan fill="#FAFAFA" font-weight="600">Android &amp; iOS internals</tspan>, stripped <tspan fill="#FAFAFA" font-weight="600">ARM64/JNI</tspan> binaries, and
+  <text x="34" y="178" class="sans" font-size="16.5" fill="#A1A1AA">
+    Researching <tspan fill="#FAFAFA" font-weight="600">Android &amp; iOS internals</tspan>, stripped <tspan fill="#FAFAFA" font-weight="600">ARM64/JNI</tspan> binaries,
   </text>
-  <text x="48" y="242" class="sans" font-size="19.5" fill="#A1A1AA">
-    <tspan fill="#FAFAFA" font-weight="600">SELinux &amp; kernel</tspan> attack surfaces — building open-source RE &amp; AI tools.
+  <text x="34" y="205" class="sans" font-size="16.5" fill="#A1A1AA">
+    and <tspan fill="#FAFAFA" font-weight="600">SELinux &amp; kernel</tspan> attack surfaces — building RE &amp; AI security tools.
   </text>
 
-  <!-- Architectural 3-Column Hairline Spec Row -->
-  <line x1="48" y1="304" x2="778" y2="304" stroke="#27272A" stroke-width="1"/>
+  <!-- ==================== TIER 1: METRIC RAIL (RIGHT) ==================== -->
+  <!-- Row 1 -->
+  <text x="688" y="84" class="mono" font-size="20" font-weight="800" fill="#3DDC84">8+ YEARS</text>
+  <text x="688" y="102" class="mono" font-size="11.5" fill="#A1A1AA">Security &amp; Malware Research</text>
+  <line x1="688" y1="114" x2="966" y2="114" stroke="#1F1F23" stroke-width="1"/>
 
-  <!-- Spec 1 -->
-  <text x="48" y="344" class="mono" font-size="23" font-weight="800" fill="#3DDC84">8+ YRS</text>
-  <text x="48" y="368" class="mono" font-size="10" letter-spacing="0.75" fill="#71717A">SECURITY &amp; MALWARE RESEARCH</text>
+  <!-- Row 2 -->
+  <text x="688" y="144" class="mono" font-size="19" font-weight="800" fill="#FAFAFA">ARM64 / JNI / KERNEL</text>
+  <text x="688" y="162" class="mono" font-size="11.5" fill="#A1A1AA">OLLVM · Ghidra · IDA · Dobby</text>
+  <line x1="688" y1="174" x2="966" y2="174" stroke="#1F1F23" stroke-width="1"/>
 
-  <!-- Divider 1 -->
-  <line x1="298" y1="316" x2="298" y2="380" stroke="#27272A" stroke-width="1"/>
+  <!-- Row 3 -->
+  <text x="688" y="204" class="mono" font-size="19" font-weight="800" fill="#FAFAFA">AI + MCP TOOLING</text>
+  <text x="688" y="222" class="mono" font-size="11.5" fill="#A1A1AA">Agentic RE &amp; Attack Graphs</text>
 
-  <!-- Spec 2 -->
-  <text x="322" y="344" class="mono" font-size="23" font-weight="800" fill="#FAFAFA">ARM64 / JNI</text>
-  <text x="322" y="368" class="mono" font-size="10" letter-spacing="0.75" fill="#71717A">OLLVM · GHIDRA · IDA · DOBBY</text>
+  <!-- ==================== TIER 2: FULL-WIDTH RESEARCH PIPELINES ==================== -->
 
-  <!-- Divider 2 -->
-  <line x1="572" y1="316" x2="572" y2="380" stroke="#27272A" stroke-width="1"/>
-
-  <!-- Spec 3 -->
-  <text x="596" y="344" class="mono" font-size="23" font-weight="800" fill="#FAFAFA">AI + MCP</text>
-  <text x="596" y="368" class="mono" font-size="10" letter-spacing="0.75" fill="#71717A">AGENTIC RE &amp; GRAPHS</text>
-
-  <!-- ==================== RIGHT SYSTEMS BLUEPRINT ==================== -->
-
-  <!-- Track 01: SELinux & Binder Attack Topology (Crimson Signal — echoes SEGraph.) -->
-  <g transform="translate(856, 72)">
-    <text x="0" y="13" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#71717A">01 // SELINUX &amp; BINDER TOPOLOGY</text>
-    <text x="614" y="13" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#FF2E4C">SEGRAPH</text>
+  <!-- Track 01: SELinux & Binder Topology (Crimson — SEGraph) -->
+  <g transform="translate(34, 256)">
+    <text x="0" y="14" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#A1A1AA">01 // SELINUX &amp; BINDER ATTACK TOPOLOGY</text>
+    <text x="932" y="14" text-anchor="end" class="mono" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#FF2E4C">SEGRAPH-ANDROID</text>
 
     <!-- Node 1: untrusted_app -->
-    <rect x="0" y="26" width="152" height="52" rx="2" fill="#121216" stroke="#FAFAFA" stroke-width="1.4"/>
-    <rect x="0" y="26" width="3.5" height="52" fill="#FAFAFA"/>
-    <text x="16" y="48.5" class="mono" font-size="13" font-weight="700" fill="#FAFAFA">untrusted_app</text>
-    <text x="16" y="66" class="mono" font-size="10" fill="#71717A">UID 10xxx // ENTRY</text>
+    <rect x="0" y="26" width="236" height="58" rx="2" fill="#121216" stroke="#FAFAFA" stroke-width="1.6"/>
+    <rect x="0" y="26" width="4" height="58" fill="#FAFAFA"/>
+    <text x="20" y="51" class="mono" font-size="15.5" font-weight="700" fill="#FAFAFA">untrusted_app</text>
+    <text x="20" y="71" class="mono" font-size="11.5" fill="#A1A1AA">UID 10xxx // ENTRY</text>
 
     <!-- Edge 1 -->
-    <line x1="154" y1="52" x2="225" y2="52" stroke="#A1A1AA" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#mWht)"/>
-    <text x="190" y="42" text-anchor="middle" class="mono" font-size="9.5" fill="#A1A1AA">binder:call</text>
+    <line x1="238" y1="55" x2="342" y2="55" stroke="#A1A1AA" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#mWht)"/>
+    <text x="292" y="44" text-anchor="middle" class="mono" font-size="11.5" fill="#D4D4D8">binder:call</text>
 
     <!-- Node 2: audioserver -->
-    <rect x="231" y="26" width="152" height="52" rx="2" fill="#160B0E" stroke="#FF2E4C" stroke-opacity="0.72" stroke-width="1.3"/>
-    <rect x="231" y="26" width="3.5" height="52" fill="#FF2E4C"/>
-    <text x="247" y="48.5" class="mono" font-size="13" font-weight="700" fill="#FAFAFA">audioserver</text>
-    <text x="247" y="66" class="mono" font-size="10" fill="#FF8597">libaudioflinger</text>
+    <rect x="348" y="26" width="236" height="58" rx="2" fill="#180B0F" stroke="#FF2E4C" stroke-opacity="0.80" stroke-width="1.5"/>
+    <rect x="348" y="26" width="4" height="58" fill="#FF2E4C"/>
+    <text x="368" y="51" class="mono" font-size="15.5" font-weight="700" fill="#FAFAFA">audioserver</text>
+    <text x="368" y="71" class="mono" font-size="11.5" fill="#FF8597">libaudioflinger · HAL</text>
 
     <!-- Edge 2 -->
-    <line x1="385" y1="52" x2="456" y2="52" stroke="#FF2E4C" stroke-width="1.8" marker-end="url(#mRed)"/>
-    <text x="421" y="42" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FF6B81">ioctl / ipc</text>
+    <line x1="586" y1="55" x2="690" y2="55" stroke="#FF2E4C" stroke-width="2.2" marker-end="url(#mRed)"/>
+    <text x="640" y="44" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FF6B81">ioctl / ipc</text>
 
     <!-- Node 3: system_server -->
-    <rect x="462" y="26" width="152" height="52" rx="2" fill="#FF2E4C" filter="url(#glowR)"/>
-    <text x="478" y="48.5" class="mono" font-size="13.5" font-weight="800" fill="#09090B">system_server</text>
-    <text x="478" y="66" class="mono" font-size="10" font-weight="700" fill="#2A050C">UID 1000 // TARGET</text>
+    <rect x="696" y="26" width="236" height="58" rx="2" fill="#FF2E4C" filter="url(#glowR)"/>
+    <text x="716" y="51" class="mono" font-size="16" font-weight="800" fill="#09090B">system_server</text>
+    <text x="716" y="71" class="mono" font-size="11.5" font-weight="700" fill="#2A050C">UID 1000 // TARGET</text>
   </g>
 
-  <!-- Subtle Horizontal Section Hairline -->
-  <line x1="856" y1="176" x2="1470" y2="176" stroke="#1F1F23" stroke-width="1"/>
+  <!-- Subtle Horizontal Track Divider -->
+  <line x1="34" y1="354" x2="966" y2="354" stroke="#18181B" stroke-width="1"/>
 
-  <!-- Track 02: Native JNI & MCP Bridge (Amber/Emerald Signal — echoes JNISleuth.) -->
-  <g transform="translate(856, 198)">
-    <text x="0" y="13" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#71717A">02 // NATIVE JNI &amp; OLLVM RECONSTRUCTION</text>
-    <text x="614" y="13" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#FF7A1A">JNISLEUTH</text>
+  <!-- Track 02: Native JNI & OLLVM Reconstruction (Amber + Emerald — JNISleuth) -->
+  <g transform="translate(34, 366)">
+    <text x="0" y="14" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#A1A1AA">02 // NATIVE JNI RECOVERY &amp; MCP BRIDGE</text>
+    <text x="932" y="14" text-anchor="end" class="mono" font-size="11.5" font-weight="800" letter-spacing="1.2" fill="#FF7A1A">JNISLEUTH-MCP</text>
 
     <!-- Node 1: classes.dex -->
-    <rect x="0" y="26" width="152" height="52" rx="2" fill="#121216" stroke="#52525B" stroke-width="1.3"/>
-    <rect x="0" y="26" width="3.5" height="52" fill="#A1A1AA"/>
-    <text x="16" y="48.5" class="mono" font-size="13" font-weight="700" fill="#FAFAFA">classes.dex</text>
-    <text x="16" y="66" class="mono" font-size="10" fill="#71717A">Jadx / Smali</text>
+    <rect x="0" y="26" width="236" height="58" rx="2" fill="#121216" stroke="#52525B" stroke-width="1.4"/>
+    <rect x="0" y="26" width="4" height="58" fill="#A1A1AA"/>
+    <text x="20" y="51" class="mono" font-size="15.5" font-weight="700" fill="#FAFAFA">classes.dex</text>
+    <text x="20" y="71" class="mono" font-size="11.5" fill="#A1A1AA">Jadx / Smali Callers</text>
 
     <!-- Edge 1 -->
-    <line x1="154" y1="52" x2="225" y2="52" stroke="#FF7A1A" stroke-width="1.7" marker-end="url(#mAmb)"/>
-    <text x="190" y="42" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FF9E52">JNI_OnLoad</text>
+    <line x1="238" y1="55" x2="342" y2="55" stroke="#FF7A1A" stroke-width="2" marker-end="url(#mAmb)"/>
+    <text x="292" y="44" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#FF9E52">JNI_OnLoad</text>
 
     <!-- Node 2: libnative.so -->
-    <rect x="231" y="26" width="152" height="52" rx="2" fill="#17100B" stroke="#FF7A1A" stroke-width="1.5" filter="url(#glowA)"/>
-    <rect x="231" y="26" width="3.5" height="52" fill="#FF7A1A"/>
-    <text x="247" y="48.5" class="mono" font-size="13" font-weight="700" fill="#FAFAFA">libnative.so</text>
-    <text x="247" y="66" class="mono" font-size="10" fill="#FF9E52">OLLVM / Dobby</text>
+    <rect x="348" y="26" width="236" height="58" rx="2" fill="#18110C" stroke="#FF7A1A" stroke-width="1.6" filter="url(#glowA)"/>
+    <rect x="348" y="26" width="4" height="58" fill="#FF7A1A"/>
+    <text x="368" y="51" class="mono" font-size="15.5" font-weight="700" fill="#FAFAFA">libnative.so</text>
+    <text x="368" y="71" class="mono" font-size="11.5" fill="#FF9E52">OLLVM BR X8 / Dobby</text>
 
     <!-- Edge 2 -->
-    <line x1="385" y1="52" x2="456" y2="52" stroke="#3DDC84" stroke-width="1.7" marker-end="url(#mGrn)"/>
-    <text x="421" y="42" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#3DDC84">MCP sync</text>
+    <line x1="586" y1="55" x2="690" y2="55" stroke="#3DDC84" stroke-width="2" marker-end="url(#mGrn)"/>
+    <text x="640" y="44" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#3DDC84">MCP sync</text>
 
     <!-- Node 3: Ghidra / IDA -->
-    <rect x="462" y="26" width="152" height="52" rx="2" fill="#0B1912" stroke="#3DDC84" stroke-width="1.5"/>
-    <rect x="462" y="26" width="3.5" height="52" fill="#3DDC84"/>
-    <text x="478" y="48.5" class="mono" font-size="13" font-weight="700" fill="#FAFAFA">Ghidra / IDA</text>
-    <text x="478" y="66" class="mono" font-size="10" fill="#3DDC84">Typed ARM64</text>
-  </g>
-
-  <!-- Architectural 2x2 Focus Index (Clean hairlines, zero bubbly pills) -->
-  <line x1="856" y1="304" x2="1470" y2="304" stroke="#27272A" stroke-width="1"/>
-  <line x1="856" y1="347" x2="1470" y2="347" stroke="#18181B" stroke-width="1"/>
-  <line x1="1164" y1="312" x2="1164" y2="386" stroke="#1F1F23" stroke-width="1"/>
-
-  <g transform="translate(856, 331)">
-    <text x="0" y="0" class="mono" font-size="11.5" font-weight="700" fill="#3DDC84">01</text>
-    <text x="26" y="0" class="sans" font-size="14" font-weight="500" fill="#E4E4E7">Android &amp; iOS Internals</text>
-
-    <text x="328" y="0" class="mono" font-size="11.5" font-weight="700" fill="#FF7A1A">02</text>
-    <text x="354" y="0" class="sans" font-size="14" font-weight="500" fill="#E4E4E7">Native Reverse Engineering</text>
-
-    <text x="0" y="42" class="mono" font-size="11.5" font-weight="700" fill="#FF2E4C">03</text>
-    <text x="26" y="42" class="sans" font-size="14" font-weight="500" fill="#E4E4E7">Kernel &amp; SELinux LPE</text>
-
-    <text x="328" y="42" class="mono" font-size="11.5" font-weight="700" fill="#3DDC84">04</text>
-    <text x="354" y="42" class="sans" font-size="14" font-weight="500" fill="#E4E4E7">Mobile Threat Defense</text>
+    <rect x="696" y="26" width="236" height="58" rx="2" fill="#0B1912" stroke="#3DDC84" stroke-width="1.6"/>
+    <rect x="696" y="26" width="4" height="58" fill="#3DDC84"/>
+    <text x="716" y="51" class="mono" font-size="15.5" font-weight="700" fill="#FAFAFA">Ghidra / IDA 9.0</text>
+    <text x="716" y="71" class="mono" font-size="11.5" fill="#3DDC84">Typed ARM64 + LLM</text>
   </g>
 
   <!-- ==================== BOTTOM TELEMETRY STRIP ==================== -->
-  <text x="48" y="436" class="mono" font-size="11.5" letter-spacing="0.8" fill="#A1A1AA">
-    <tspan fill="#FAFAFA" font-weight="700">GITHUB.COM/NIGHTHAWKK</tspan>  &#160;//&#160;  X.COM/NIGHTHAWK0110
+  <text x="34" y="476" class="mono" font-size="11.5" letter-spacing="0.6" fill="#A1A1AA">
+    <tspan fill="#FAFAFA" font-weight="700">GITHUB.COM/NIGHTHAWKK</tspan>  ·  X.COM/NIGHTHAWK0110  ·  LINKEDIN.COM/IN/NIGHTHAWKK
   </text>
-  <text x="1472" y="436" text-anchor="end" class="mono" font-size="11" letter-spacing="1.0" fill="#71717A">
-    OPEN-SOURCE SECURITY TOOLING &amp; EXPLOIT RESEARCH
-  </text>
+  <text x="966" y="476" text-anchor="end" class="mono" font-size="11.5" letter-spacing="0.8" fill="#71717A">MOBILE DEFENSE &amp; EXPLOIT RESEARCH</text>
 </svg>
